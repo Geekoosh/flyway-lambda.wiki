@@ -1,0 +1,1 @@
+Flyway is a widely used DB schema migration tool. The schema changes are usually committed side-by-side with the code/ORM changes, expecting the new schema. Flyway maintains a schema version within the DB and responsible for updating the schema from the version the DB is at to the latest version it knows of.
