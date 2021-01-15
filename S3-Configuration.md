@@ -1,4 +1,4 @@
-Flyway lambda supports loading S3 bucket configuration from environment variables, function parameters.
+Flyway lambda supports loading S3 bucket configuration from environment variables and function parameters.
 
 **Function parameters take precedence over environment variables.**
 
