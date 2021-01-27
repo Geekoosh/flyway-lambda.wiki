@@ -1,2 +1,5 @@
 * [Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/Configuration)
   * [Flyway Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/Flyway-Configuration)
+  * [Git Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/Git-Configuration)
+  * [RDS Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/RDS-Configuration)
+  * [S3 Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/S3-Configuration)
