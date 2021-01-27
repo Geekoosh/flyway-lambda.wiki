@@ -27,5 +27,4 @@ aws lambda create-function --function-name flyway-lambda \
 --memory-size 512 --timeout 60 \
 --environment Variables={GIT_REPOSITORY=https://gitprovider/gitrepo.git,DB_CONNECTION_STRING=https://myrds/endpoint}
 ```
-Note we are overriding the defaults to a higher memory limit of 512GB and a longer timeout period of 60 seconds.
-
+**Note:** we are overriding the defaults to a higher memory limit of 512GB and a longer timeout period of 60 seconds.
