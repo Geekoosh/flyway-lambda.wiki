@@ -5,3 +5,4 @@
   * [RDS Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/RDS-Configuration)
   * [S3 Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/S3-Configuration)
 * [Deployment](https://github.com/Geekoosh/flyway-lambda/wiki/Deployment)
+* [Execute Lambda](https://github.com/Geekoosh/flyway-lambda/wiki/Execute-Flyway-Lambda)
