@@ -3,7 +3,7 @@ The most basic flyway lambda execution is:
 ```
 aws lambda invoke --function-name FlywayLambda response.json
 ```
-Note: the above execution is possible when you set Git/S3, RDS, and Flyway configuration via environment variables
+**Note**: the above execution is possible when you already set Git/S3, RDS, and Flyway configuration via environment variables.
 
 Flyway lambda allows overriding defaults and environment variables at lambda execution using the execution payload.
 
