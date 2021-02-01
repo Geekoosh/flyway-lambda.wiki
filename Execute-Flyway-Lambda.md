@@ -13,8 +13,8 @@ aws lambda invoke --function-name FlywayLambda --payload '{ "flywayRequest": {"f
 
 Payload fields and thier options:
 
-| Option              | Field  | Parameters|
-| ------------------- | ------------ | ------------- | -------------- | ------ | --- | -- |
+| Option              | Payload Field  | Parameters |
+| ------------------- | ------------ | ------------- |
 | Git options    | gitRequest | [Git Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/Git-Configuration)| 
 | S3 options    | s3Request | [S3 Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/S3-Configuration)| 
 | RDS options    | dbRequest | [RDS Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/RDS-Configuration)| 
