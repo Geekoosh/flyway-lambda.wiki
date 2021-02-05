@@ -11,7 +11,7 @@ Flyway lambda allows overriding defaults and environment variables at lambda exe
 aws lambda invoke --function-name FlywayLambda --payload '{ "flywayRequest": {"flywayMethod": "baseline", "baselineVersion": "1.1"} }' response.json
 ```
 
-Payload fields and thier options:
+Payload fields and their options:
 
 | Option              | Payload Field  | Parameters |
 | ------------------- | ------------ | ------------- |
@@ -19,3 +19,6 @@ Payload fields and thier options:
 | S3 options    | s3Request | [S3 Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/S3-Configuration)| 
 | RDS options    | dbRequest | [RDS Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/RDS-Configuration)| 
 | Flyway options    | flywayRequest | [Flyway Configuration](https://github.com/Geekoosh/flyway-lambda/wiki/Flyway-Configuration)| 
+
+## Flyway methods
+flyway-lambda supports the full range of Flyway functionality including [migrate](https://flywaydb.org/documentation/command/migrate), [info](https://flywaydb.org/documentation/command/info), [baseline](https://flywaydb.org/documentation/command/baseline), [clean](https://flywaydb.org/documentation/command/clean), [repair](https://flywaydb.org/documentation/command/repair) and [validate](https://flywaydb.org/documentation/command/validate).
